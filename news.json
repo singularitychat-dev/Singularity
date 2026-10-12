@@ -1,5 +1,10 @@
 [
   {
+    "date": "10/11/2026",
+    "header": "New Singularity product arriving soon",
+    "body": "Hey, everyone! I hope you all are enjoying Singularity! We've been working on something for the past few months now, and we wanted to share some stuff about it!\n\nWhat's this \"new Singularity product\", you ask? Well, this is none other than SinguOS! SinguOS is an operating system inspired by other popular operating systems. It will have features like Chatbox and FileDrop. Also, using the DevKit, you can work with SinguOS APIs, build your own SinguOS app, and publish it to the SinguStore!\n\nThere currently isn't a set date for SinguOS to release yet, but we are actively working on polishing things up so we can release the OS! Stay tuned!\n\nThank you for reaeding. Stay safe!"
+  },
+  {
     "date": "10/3/2026",
     "header": "Coming Soon: Profiles and DMs",
     "body": "Hey, everyone! I hope you all are enjoying Singularity! 0.10.1 is released, and we wanted to tell you what we have planned for the future.\n\nSoon, you'll be able to create a profile on Singularity, as well as add other Singularity users as friends, and even message them privately! This is possible because of 0.10.1 adding support for usernames, allowing for Singularity to send private messages to users.\n\nExpect profiles and direct messages to release by 0.11.0. When the update releases, you'll be able to add people as friends and privately message them.\n\nThank you for reading. Stay safe!"
